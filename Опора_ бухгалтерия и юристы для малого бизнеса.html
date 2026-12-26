@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Опора: бухгалтерия и юристы для малого бизнеса</title>
+<meta name="claude:search" content="Пример сайта вымышленной компании «Опора» для малого бизнеса: список услуг с ценами, раздел о компании, этапы работы, вопросы и форма заявки. Бизнес-лендинг в сине-жёлтых тонах. Заявки никуда не отправляются.">
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--soft:#eef1f7;--ink:#14213d;--mute:#56607a;--blue:#1f3fbf;--on:#fff;--sun:#ffd23f;--dark:#14213d;--line:#d5dbe8;--err:#b3261e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1626;--soft:#19233a;--ink:#eef1f8;--mute:#a9b3cb;--line:#2d3955;--err:#ff8a80}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1626;--soft:#19233a;--ink:#eef1f8;--mute:#a9b3cb;--line:#2d3955;--err:#ff8a80}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Golos Text",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.w{max-width:1080px;margin:auto;padding:0 22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+header .w{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding-top:12px;padding-bottom:12px}
+.logo{font-weight:800;font-size:24px;text-decoration:none;color:var(--ink)}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
+nav a:hover{text-decoration:underline}
+.btn{display:inline-block;border:2px solid transparent;border-radius:6px;padding:12px 22px;font:700 16px "Golos Text",system-ui,sans-serif;background:var(--sun);color:#14213d;cursor:pointer;text-decoration:none}
+.btn:hover{filter:brightness(.93)}
+.ghost{background:none;color:inherit;border-color:currentColor}
+:focus-visible{outline:3px solid #e08a00;outline-offset:2px}
+h1{font-size:clamp(34px,6vw,62px);line-height:1.08;font-weight:800}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.15;margin-bottom:24px}
+h3{font-size:20px}
+section{padding:72px 0}
+.hero,.send{background:var(--blue);color:var(--on)}
+.two{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center}
+.hero p{font-size:20px;margin:22px 0 30px;max-width:520px}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.plan{background:var(--sun);color:#14213d;padding:28px;border-radius:4px 40px 4px 4px}
+.plan label{display:flex;gap:12px;padding:11px 0;border-top:1px solid #14213d33;cursor:pointer}
+.plan input{width:20px;height:20px;accent-color:#14213d;margin-top:3px}
+.plan input:checked+span{text-decoration:line-through;opacity:.65}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:22px 0;font-weight:700;font-size:20px}
+summary::after{content:"+";font-size:26px;line-height:1}
+details[open] summary::after{content:"−"}
+summary span{margin-left:auto;font-weight:500;color:var(--mute);white-space:nowrap}
+details div{padding:0 0 24px;max-width:640px}
+details .btn{margin-top:14px;background:var(--blue);color:#fff}
+.soft{background:var(--soft)}
+ol{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding:0;list-style:none;counter-reset:s}
+ol li{border-top:4px solid var(--blue);padding-top:16px;counter-increment:s}
+ol h3::before{content:counter(s)". "}
+form{display:grid;gap:14px;color:var(--ink);background:var(--bg);padding:28px;border-radius:8px}
+form label{font-weight:500;font-size:15px}
+input:not([type=checkbox]),select,textarea{width:100%;margin-top:5px;padding:12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit}
+.err{color:var(--err);font-size:14px;min-height:1em}
+#ok{display:none;background:var(--bg);color:var(--ink);padding:32px;border-radius:8px}
+footer{padding:40px 0;color:var(--mute);font-size:15px}
+@media(max-width:760px){.two,ol{grid-template-columns:1fr}section{padding:52px 0}summary{flex-wrap:wrap;font-size:18px}header{position:static}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a class="logo" href="#top">Опора</a>
+<nav><a href="#services">Услуги</a><a href="#about">О нас</a><a href="#how">Как работаем</a><a href="#faq">Вопросы</a><a href="#request">Контакты</a></nav>
+<a class="btn" href="#request">Оставить заявку</a>
+</div></header>
+<main id="top">
+<section class="hero"><div class="w two">
+<div>
+<h1>Вы ведёте бизнес. Бумаги ведём мы</h1>
+<p>Бухгалтерия, налоги, договоры и кадры для кафе, магазинов и небольших компаний.</p>
+<div class="acts"><a class="btn" href="#request">Получить консультацию</a><a class="btn ghost" href="#services">Посмотреть услуги</a></div>
+</div>
+<div class="plan">
+<h3>Что снимем с вас в этом месяце</h3>
+<p style="font-size:15px;margin:4px 0 12px">Отметьте, что уже надоело делать самим</p>
+<label><input type="checkbox"><span>Сдать налоговые отчёты</span></label>
+<label><input type="checkbox"><span>Посчитать зарплату</span></label>
+<label><input type="checkbox"><span>Проверить договор аренды</span></label>
+<label><input type="checkbox"><span>Оформить нового сотрудника</span></label>
+</div>
+</div></section>
+
+<section id="services"><div class="w">
+<h2>Услуги и цены</h2>
+<details open><summary>Бухгалтерия<span>от 9 000 сом в месяц</span></summary><div><p>Ведём учёт, готовим и сдаём отчётность, напоминаем о платежах. Раз в месяц присылаем понятную сводку: доходы, расходы, налоги.</p><button class="btn" data-s="Бухгалтерия">Заказать бухгалтерию</button></div></details>
+<details><summary>Юридическая помощь<span>от 6 000 сом</span></summary><div><p>Составляем и проверяем договоры, готовим претензии, отвечаем на письма госорганов.</p><button class="btn" data-s="Юридическая помощь">Заказать юриста</button></div></details>
+<details><summary>Кадры и зарплата<span>от 4 000 сом в месяц</span></summary><div><p>Приём и увольнение, приказы, отпуска, расчёт зарплаты и взносов.</p><button class="btn" data-s="Кадры и зарплата">Заказать кадровый учёт</button></div></details>
+<details><summary>Регистрация бизнеса<span>от 5 000 сом</span></summary><div><p>Поможем выбрать форму и налоговый режим, соберём документы и подадим их.</p><button class="btn" data-s="Регистрация бизнеса">Заказать регистрацию</button></div></details>
+</div></section>
+
+<section class="soft" id="about"><div class="w two">
+<div><h2>О компании</h2>
+<p>«Опора» начиналась с двух бухгалтеров, которые помогали соседней пекарне разобраться с отчётами. Сегодня у нас команда бухгалтеров и юристов, а подход тот же: объясняем простыми словами и отвечаем за свою работу.</p></div>
+<div><h3>Что мы обещаем</h3><p>За вами закреплён один специалист.<br>Отвечаем в течение рабочего дня.<br>Цену называем до начала работы.</p></div>
+</div></section>
+
+<section id="how"><div class="w">
+<h2>Как начинается работа</h2>
+<ol>
+<li><h3>Заявка</h3><p>Вы пишете, что нужно. Мы перезваниваем и задаём пару вопросов.</p></li>
+<li><h3>Разбор</h3><p>Смотрим документы, называем цену и сроки.</p></li>
+<li><h3>Договор</h3><p>Подписываем и берём дела в работу.</p></li>
+</ol>
+</div></section>
+
+<section id="faq" class="soft"><div class="w">
+<h2>Частые вопросы</h2>
+<details><summary>Можно перейти к вам в середине года?</summary><div>Да. Сначала проверим прошлый учёт и покажем, что нужно исправить.</div></details>
+<details><summary>Нужно приезжать в офис?</summary><div>Нет, документы можно присылать онлайн.</div></details>
+<details><summary>Первая консультация платная?</summary><div>Нет, первые 30 минут бесплатно.</div></details>
+</div></section>
+
+<section class="send" id="request"><div class="w two">
+<div><h2>Расскажите о вашем деле</h2>
+<p>Перезвоним и подскажем, с чего начать.</p>
+<p style="margin-top:24px">+996 000 000 000<br>hello@opora.example<br>Пн–Пт, 9:00–18:00</p></div>
+<div>
+<form id="f" novalidate>
+<label>Ваше имя<input id="name" autocomplete="name"></label>
+<label>Телефон<input id="tel" type="tel" autocomplete="tel"></label>
+<label>Услуга<select id="srv"><option>Пока не знаю</option><option>Бухгалтерия</option><option>Юридическая помощь</option><option>Кадры и зарплата</option><option>Регистрация бизнеса</option></select></label>
+<label>Комментарий<textarea id="msg" rows="3"></textarea></label>
+<p class="err" id="err" role="alert"></p>
+<button class="btn">Отправить заявку</button>
+</form>
+<div id="ok" role="status"><h3>Заявка заполнена</h3><p id="sum" style="margin:10px 0 18px"></p><button class="btn" id="again">Заполнить ещё одну</button></div>
+</div>
+</div></section>
+</main>
+<footer><div class="w">© 2026 «Опора». Это сайт-пример: компания, цены и контакты вымышлены. <a href="#top" style="color:inherit">Наверх</a></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{$('srv').value=b.dataset.s;$('request').scrollIntoView();$('name').focus({preventScroll:true})});
+$('f').onsubmit=e=>{
+e.preventDefault();
+const n=$('name').value.trim(),t=$('tel').value.replace(/\D/g,'');
+if(!n){$('err').textContent='Напишите, как к вам обращаться.';$('name').focus();return}
+if(t.length<9){$('err').textContent='Введите номер телефона полностью, минимум 9 цифр.';$('tel').focus();return}
+$('err').textContent='';
+$('sum').textContent=n+', услуга: «'+$('srv').value+'». Это демо, поэтому данные никуда не отправлены.';
+$('f').style.display='none';$('ok').style.display='block';
+};
+$('again').onclick=()=>{$('f').reset();$('ok').style.display='none';$('f').style.display='grid'};
+</script>
+</body>
+</html>
