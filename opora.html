@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Опора Барбершоп</title>
+<meta name="claude:search" content="Пример минималистичного сайта вымышленного барбершопа «Опора»: услуги и цены, мастера, онлайн-запись с выбором даты и времени, анимированный барберский столб. Заявки никуда не отправляются.">
+<link href="https://fonts.googleapis.com/css2?family=Oranienbaum&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f4f5f2;--ink:#14251f;--mute:#5d6b65;--line:#cfd6d1;--red:#b8332b;--deep:#14362b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e1b17;--ink:#edf1ee;--mute:#9fb0a8;--line:#294037;--red:#e4685f}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e1b17;--ink:#edf1ee;--mute:#9fb0a8;--line:#294037;--red:#e4685f}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 "Golos Text",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:9}
+.w{max-width:960px;margin:auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;border-bottom:1px solid var(--line)}
+header .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding-top:16px;padding-bottom:16px}
+a{color:inherit;text-decoration:none}
+nav{display:flex;gap:22px;font-size:15px}
+nav a{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .35s}
+nav a:hover{background-size:100% 1px}
+h1,h2,.logo{font-family:Oranienbaum,Georgia,serif;font-weight:400}
+.logo{font-size:24px}
+h1{font-size:clamp(48px,9vw,104px);line-height:1}
+h1 span{display:block;overflow:hidden;padding-bottom:.08em}
+h1 i{display:block;font-style:normal;animation:up 1s cubic-bezier(.2,.8,.2,1) both}
+h1 span+span i{animation-delay:.18s}
+h2{font-size:clamp(34px,5vw,52px);line-height:1.1;margin-bottom:28px}
+@keyframes up{from{transform:translateY(105%)}}
+.hero{display:flex;justify-content:space-between;align-items:center;gap:32px;min-height:78vh;padding-top:48px;padding-bottom:48px}
+.hero p{max-width:440px;margin:26px 0 32px;color:var(--mute);font-size:19px}
+.pole{flex:none;width:64px;height:380px;border:10px solid var(--ink);border-width:22px 5px;border-radius:40px;background:repeating-linear-gradient(-35deg,#b8332b 0 20px,#fff 20px 40px,#23488f 40px 60px,#fff 60px 80px);background-size:100% 139.5px;animation:spin 2.4s linear infinite}
+@keyframes spin{to{background-position:0 -139.5px}}
+.btn{display:inline-block;padding:15px 30px;border:1px solid var(--ink);border-radius:50px;background:var(--ink);color:var(--bg);font:600 16px "Golos Text",system-ui,sans-serif;cursor:pointer;transition:background .3s,color .3s,transform .2s}
+.btn:hover{background:transparent;color:var(--ink)}
+.btn:active{transform:scale(.97)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+section,section.w{padding-top:80px;padding-bottom:80px}
+.row{display:flex;align-items:baseline;gap:16px;width:100%;padding:22px 0;border:0;border-bottom:1px solid var(--line);background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;transition:padding .35s,color .35s}
+.row:hover{padding-left:16px;color:var(--red)}
+.row b{font:400 26px Oranienbaum,Georgia,serif}
+.row small{color:var(--mute)}
+.row em{margin-left:auto;font-style:normal;white-space:nowrap}
+.dark{background:var(--deep);color:#eef2ef}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.cols div{border-top:1px solid #ffffff44;padding-top:20px}
+.cols h3{font:400 32px Oranienbaum,Georgia,serif}
+.cols p{opacity:.8;margin-bottom:16px}
+.cols .btn{background:none;color:#eef2ef;border-color:#eef2ef;padding:9px 20px}
+.cols .btn:hover{background:#eef2ef;color:#14362b}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label,fieldset{display:block;border:0;padding:0;font-size:14px;color:var(--mute);min-width:0}
+input,select{width:100%;margin-top:4px;padding:12px 0;border:0;border-bottom:1px solid var(--line);border-radius:0;background:var(--bg);color:var(--ink);font:17px "Golos Text",system-ui,sans-serif}
+.full{grid-column:1/-1}
+.times{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.times button{padding:9px 18px;border:1px solid var(--line);border-radius:50px;background:none;color:var(--ink);font:inherit;cursor:pointer;transition:.25s}
+.times button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.times button:disabled{opacity:.3;cursor:default;text-decoration:line-through}
+#err{color:var(--red);min-height:1.6em}
+#ok{display:none;border:1px solid var(--line);padding:36px;animation:in .6s both}
+#ok p{margin:0 0 22px}
+@keyframes in{from{opacity:0;transform:translateY(16px)}}
+.r{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}
+.r.on{opacity:1;transform:none}
+footer{border-top:1px solid var(--line);padding:36px 0;font-size:15px;color:var(--mute)}
+@media(max-width:700px){.cols,form{grid-template-columns:1fr}.pole{width:34px;height:240px;border-width:14px 3px}.hero{gap:16px}section,section.w{padding-top:56px;padding-bottom:56px}.row{flex-wrap:wrap}.row small{order:3;width:100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.r{opacity:1;transform:none}}
+nav{flex-wrap:wrap;gap:8px 20px}
+.arch{flex:none;width:320px;height:470px;border-radius:160px 160px 12px 12px;background:var(--deep);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;color:#eef2ef;outline:1px solid var(--line);outline-offset:12px}
+.arch .pole{width:60px;height:300px;border-color:#d8c8a0}
+.arch p{margin:0;color:#eef2ef;font:22px Oranienbaum,Georgia,serif}
+.tick{overflow:hidden;background:var(--red);color:#fff;white-space:nowrap;padding:14px 0;font:22px Oranienbaum,Georgia,serif}
+.tick div{display:inline-block;animation:tick 30s linear infinite}
+.tick span{padding-right:48px}
+@keyframes tick{to{transform:translateX(-50%)}}
+.facts,.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.facts{padding-top:56px}
+.facts div{border-left:1px solid var(--line);padding-left:18px;color:var(--mute)}
+.facts b{display:block;font:400 48px/1.1 Oranienbaum,Georgia,serif;color:var(--ink)}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{display:flex;flex-direction:column;padding:16px 16px 22px;background:#ffffff0d;border:1px solid #ffffff26;border-radius:160px 160px 14px 14px;transition:transform .4s}
+.card:hover{transform:translateY(-8px)}
+.face{height:230px;border-radius:150px 150px 8px 8px;display:grid;place-items:center;font:120px Oranienbaum,Georgia,serif;background:#d8c8a0;color:#14362b}
+.card:nth-child(2) .face{background:#b8332b;color:#fff}
+.card:nth-child(3) .face{background:#23488f;color:#fff}
+.card h3{font:400 34px Oranienbaum,Georgia,serif;margin-top:16px}
+.card p{opacity:.8;font-size:15px}
+.card dl{margin:16px 0 20px;font-size:15px}
+.card dl div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid #ffffff26}
+.card dt{opacity:.65}.card dd{text-align:right}
+.card .btn{margin-top:auto;background:#eef2ef;color:#14362b;border-color:#eef2ef}
+.card .btn:hover{background:transparent;color:#eef2ef}
+.steps div{border-top:2px solid var(--ink);padding-top:14px;color:var(--mute);font-size:15px}
+.steps h3{font:400 26px Oranienbaum,Georgia,serif;color:var(--ink)}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font:24px Oranienbaum,Georgia,serif}
+details p{margin-top:10px;color:var(--mute)}
+@media(max-width:800px){.team{grid-template-columns:1fr;max-width:380px;margin:auto}.facts,.steps{grid-template-columns:1fr 1fr}.hero{flex-direction:column;align-items:flex-start}.arch{align-self:center;width:260px;height:380px}.arch .pole{height:220px}}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="logo" href="#top">Опора Барбершоп</a>
+<nav><a href="#services">Услуги</a><a href="#masters">Мастера</a><a href="#visit">Визит</a><a href="#faq">Вопросы</a><a href="#book">Запись</a></nav></div></header>
+<main id="top">
+<div class="w hero">
+<div>
+<h1><span><i>Держим</i></span><span><i>форму</i></span></h1>
+<p>Стрижки и бритьё без спешки. Садитесь в кресло, остальное наша забота.</p>
+<a class="btn" href="#book">Записаться</a>
+</div>
+<div class="arch"><div class="pole" aria-hidden="true"></div><p>Барбершоп с 2019 года</p></div>
+</div>
+
+<div class="tick" aria-hidden="true"><div><span>Стрижки</span><span>✦</span><span>Бритьё опасной бритвой</span><span>✦</span><span>Горячее полотенце</span><span>✦</span><span>Уход за бородой</span><span>✦</span><span>Стрижки</span><span>✦</span><span>Бритьё опасной бритвой</span><span>✦</span><span>Горячее полотенце</span><span>✦</span><span>Уход за бородой</span><span>✦</span><span>Стрижки</span><span>✦</span><span>Бритьё опасной бритвой</span><span>✦</span><span>Горячее полотенце</span><span>✦</span><span>Уход за бородой</span><span>✦</span><span>Стрижки</span><span>✦</span><span>Бритьё опасной бритвой</span><span>✦</span><span>Горячее полотенце</span><span>✦</span><span>Уход за бородой</span><span>✦</span></div></div>
+<div class="w facts r">
+<div><b>3</b>мастера в команде</div>
+<div><b>19</b>лет общего стажа</div>
+<div><b>7</b>дней в неделю</div>
+<div><b>5</b>услуг без доплат за мелочи</div>
+</div>
+<section class="w r" id="services">
+<h2>Ничего лишнего</h2>
+<button class="row" data-s="Мужская стрижка"><b>Мужская стрижка</b><small>45 минут</small><em>900 сом</em></button>
+<button class="row" data-s="Стрижка и борода"><b>Стрижка и борода</b><small>75 минут</small><em>1 400 сом</em></button>
+<button class="row" data-s="Моделирование бороды"><b>Моделирование бороды</b><small>30 минут</small><em>600 сом</em></button>
+<button class="row" data-s="Королевское бритьё"><b>Королевское бритьё</b><small>40 минут, горячее полотенце</small><em>800 сом</em></button>
+<button class="row" data-s="Детская стрижка"><b>Детская стрижка</b><small>30 минут</small><em>600 сом</em></button>
+</section>
+
+<section class="dark" id="masters"><div class="w r"><h2>Руки, которым доверяют</h2><div class="team">
+<article class="card"><div class="face" aria-hidden="true">А</div><h3>Арсен</h3><p>Старший барбер. Заметит то, что вы не видите в зеркале.</p>
+<dl><div><dt>Стаж</dt><dd>9 лет</dd></div><div><dt>Конёк</dt><dd>Классика и фейд</dd></div><div><dt>Обучение</dt><dd>Курс наставников</dd></div></dl>
+<button class="btn" data-m="Арсен">Записаться к Арсену</button></article>
+<article class="card"><div class="face" aria-hidden="true">Т</div><h3>Тимур</h3><p>Мастер по бороде. Спокойно объяснит, как ухаживать дома.</p>
+<dl><div><dt>Стаж</dt><dd>6 лет</dd></div><div><dt>Конёк</dt><dd>Борода и бритьё</dd></div><div><dt>Обучение</dt><dd>Курс опасного бритья</dd></div></dl>
+<button class="btn" data-m="Тимур">Записаться к Тимуру</button></article>
+<article class="card"><div class="face" aria-hidden="true">Д</div><h3>Данияр</h3><p>Барбер. Терпения хватает даже на самых юных.</p>
+<dl><div><dt>Стаж</dt><dd>4 года</dd></div><div><dt>Конёк</dt><dd>Кроп и текстура</dd></div><div><dt>Обучение</dt><dd>Курс мужских стрижек</dd></div></dl>
+<button class="btn" data-m="Данияр">Записаться к Данияру</button></article>
+</div></div></section>
+
+<section class="w r" id="visit"><h2>Как проходит визит</h2><div class="steps">
+<div><h3>Встреча</h3>Предложим чай или кофе и проводим к креслу.</div>
+<div><h3>Разговор</h3>Обсудим форму, длину и как вы укладываетесь по утрам.</div>
+<div><h3>Работа</h3>Стрижём без спешки и проверяем результат вместе с вами.</div>
+<div><h3>Финиш</h3>Моем, укладываем и показываем, как повторить дома.</div>
+</div></section>
+
+<section class="w r" id="book">
+<h2>Ваше время</h2>
+<form id="f" novalidate>
+<label>Услуга<select id="s"><option>Мужская стрижка</option><option>Стрижка и борода</option><option>Моделирование бороды</option><option>Королевское бритьё</option><option>Детская стрижка</option></select></label>
+<label>Мастер<select id="m"><option>Любой свободный</option><option>Арсен</option><option>Тимур</option><option>Данияр</option></select></label>
+<label class="full">Дата<input type="date" id="d"></label>
+<fieldset class="full"><legend>Время</legend><div class="times" id="t"></div></fieldset>
+<label>Имя<input id="n" autocomplete="name"></label>
+<label>Телефон<input id="p" type="tel" autocomplete="tel"></label>
+<p class="full" id="err" role="alert"></p>
+<div class="full"><button class="btn">Записаться</button></div>
+</form>
+<div id="ok" role="status"><h2>Кресло ваше</h2><p id="sum"></p><button class="btn" id="again">Новая запись</button></div>
+</section>
+<section class="w r" id="faq"><h2>Перед визитом</h2>
+<details><summary>Что, если я опаздываю?</summary><p>Позвоните нам. До 10 минут подождём, дальше предложим другое время.</p></details>
+<details><summary>Не знаю, какую стрижку хочу</summary><p>Это нормально. Мастер посмотрит на форму головы и волосы и предложит варианты.</p></details>
+<details><summary>Как отменить запись?</summary><p>Позвоните за два часа до визита, этого достаточно.</p></details>
+</section>
+</main>
+<footer><div class="w">Опора Барбершоп, ул. Примерная, 1<br>Ежедневно с 10:00 до 21:00. +996 000 000 000<br>Сайт-пример: барбершоп, мастера, цены и контакты вымышлены. <a href="#top">Наверх ↑</a></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+let time='';
+const pad=n=>String(n).padStart(2,'0');
+const now=new Date(),today=now.getFullYear()+'-'+pad(now.getMonth()+1)+'-'+pad(now.getDate());
+$('d').min=$('d').value=today;
+function slots(){
+time='';$('t').textContent='';
+['10:00','11:30','13:00','14:30','16:00','17:30','19:00','20:00'].forEach(x=>{
+const b=document.createElement('button');b.type='button';b.textContent=x;b.setAttribute('aria-pressed','false');
+b.disabled=$('d').value===today&&parseInt(x)<=new Date().getHours();
+b.onclick=()=>{time=x;[...$('t').children].forEach(c=>c.setAttribute('aria-pressed',c===b))};
+$('t').append(b)});
+}
+$('d').onchange=slots;slots();
+function show(form){$('f').style.display=form?'grid':'none';$('ok').style.display=form?'none':'block'}
+document.querySelectorAll('[data-s],[data-m]').forEach(b=>b.onclick=()=>{
+if(b.dataset.s)$('s').value=b.dataset.s;else $('m').value=b.dataset.m;
+show(true);$('book').scrollIntoView()});
+$('f').onsubmit=e=>{
+e.preventDefault();
+const n=$('n').value.trim();
+const bad=!$('d').value||$('d').value<today?'Выберите дату не раньше сегодняшней.':!time?'Выберите свободное время. Если на сегодня всё занято, поменяйте дату.':!n?'Напишите ваше имя.':$('p').value.replace(/\D/g,'').length<9?'Введите телефон полностью, минимум 9 цифр.':'';
+$('err').textContent=bad;if(bad)return;
+$('sum').textContent=n+', ждём вас '+$('d').value.split('-').reverse().join('.')+' в '+time+'. Услуга: '+$('s').value+'. Мастер: '+$('m').value.toLowerCase().replace(/^./,c=>c.toUpperCase())+'. Это демо, запись никуда не отправлена.';
+show(false);
+};
+$('again').onclick=()=>{$('f').reset();$('d').value=today;slots();show(true)};
+const io=new IntersectionObserver(l=>l.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.08});
+document.querySelectorAll('.r').forEach(x=>io.observe(x));
+</script>
+</body>
+</html>
